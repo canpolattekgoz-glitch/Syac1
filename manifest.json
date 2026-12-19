@@ -2,16 +2,32 @@
   "name": "Deneme Sayacı",
   "short_name": "Sayaç",
   "description": "Sözel ve sayısal deneme oturumu sayacı",
-  "id": "./",
-  "start_url": "./",
-  "scope": "./",
+  "id": "/Syac1/",
+  "start_url": "/Syac1/",
+  "scope": "/Syac1/",
   "display": "standalone",
   "orientation": "any",
+  "lang": "tr",
   "background_color": "#0b1020",
   "theme_color": "#0b1020",
-  "lang": "tr",
   "icons": [
-    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
-    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+    {
+      "src": "/Syac1/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Syac1/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Syac1/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
